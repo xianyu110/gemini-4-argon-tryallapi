@@ -2,6 +2,8 @@
 
 > **Gemini 4 Argon**（TryAllAPI 模型 ID：`gemini-4-argon`）是 Google Gemini 4 系列旗舰推理模型，价格接口描述面向复杂软件工程、深奥数学与科学问题解决、自主多步代理以及长达 100 万 token 的长解码。价格接口标签为「对话、识图、工具」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-10-29（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：TryAllAPI 全部 278 个在架模型的实时价格、分组倍率与模型广场实操截图核验见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Gemini 4 Argon · gemini-4-argon · TryAllAPI · OpenAI 兼容 · gemini · `/v1/chat/completions` · Google
 
 ---
@@ -202,6 +204,7 @@ TryAllAPI 上是 **`gemini-4-argon`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 全模型实测汇总 | [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-10-29（北京），以页面实时为准。
